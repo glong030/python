@@ -1,3 +1,3 @@
 
 x = "hello world "
-print(x * 10000)
+print(x * 100)
